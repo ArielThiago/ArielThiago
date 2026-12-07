@@ -3,11 +3,11 @@
 
 ## 🌟 Sobre mim  
 
-📱 Meu nome é **Ariel Ribeiro**, técnico em **Desenvolvimento de Sistemas** pelo Senai, e estou cursando **Jogos Digitais** na Fatec.  
+📱 Meu nome é **Ariel Thiago**, técnico em **Desenvolvimento de Sistemas** pelo Senai SP, e estou cursando **Jogos Digitais**(2º ano) na Fatec Ourinhos.  
 
-💡 Tenho experiência em **criação de jogos, programação e design digital**, com foco em **C#, GML, HTML, CSS, Java e Python**.  
+💡 Tenho experiência em **criação de jogos, programação e design digital**, com foco em **C#, GML, HTML, CSS e Python**.  
 
-🎮 Produzo jogos independentes publicados no [Itch.io](https://neowizardgang.itch.io) e conteúdos de games no meu canal do [YouTube](https://www.youtube.com/@neon_charger80).  
+🎮 Produzo jogos independentes publicados no [Itch.io](https://neon-charger80.itch.io/) e conteúdos de games no meu canal do [YouTube](https://www.youtube.com/@neon_charger80).  
 
 💻 Busco constantemente aprimorar minhas habilidades em **game design, desenvolvimento de software e tecnologia em geral**.  
 
@@ -21,10 +21,14 @@
   <img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
 </a>
 
-<a href="https://neowizardgang.itch.io" target="_blank">
+<a href="https://neon-charger80.itch.io/" target="_blank">
   <img loading="lazy" src="https://img.shields.io/badge/Itch.io-333333?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io">
 </a>
-</div>
+
+<a href="https://www.linkedin.com/in/ariel-ribeiro-69515a3a0/" target="_blank">
+  <img loading="lazy" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=white&style=for-the-badge" alt="LinkedIn">
+</a>
+  </div>
 
 ##  📈 Habilidades
 
@@ -46,10 +50,6 @@
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
   <img loading="lazy" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-</a>
-
-<a href="https://docs.oracle.com/en/java/" target="_blank">
-  <img loading="lazy" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java">
 </a>
 
 <a href="https://www.python.org" target="_blank">
@@ -85,24 +85,24 @@
 * 🥈 2º Lugar no **Hackathon Agrotech 2025** - Osvaldo Cruz (Equipe *Agro Solutio*)
 * 📈 7º Lugar em **Jogos Digitais** na Fatec
 * ✅ Conclusão do curso completo de **Desenvolvimento de Games (Danki.Code)**  
-* 📚 Desenvolvimento de uma **plataforma local de estudos para vestibulares** com foco no ENEM  
-* 🎥 Produção de conteúdo no **YouTube há mais de 3 anos**  
-* 🎮 Jogos lançados no **Itch.io**, inspirados em shooters clássicos e plataformas  
+* 📚 Desenvolvimento de uma plataforma de gerenciamento de sistemas local 
+* 🎥 Produção de vídeos no YouTube há mais de 4 anos
+* 🎮 Jogos lançados no **Itch.io**, de autorias pessoais e projetos integradores
 
 ---
 
 ## 🚀 O que faço atualmente  
 
-* 🗄️ Aprimorando o **GitHub**, **LinkedIn** e meu Site de **Portfólio**
-* 📘 Cursando **Jogos Digitais** pela Fatec  
-* 🎬 Gravando e editando vídeos para meu canal no YouTube  
+* 🗄️ Aprimorando habilidades na **Unity**, **Blender**, **LinkedIn** e meu Site de **Portfólio**
+* 📘 Cursando **Jogos Digitais 2º ano** pela Fatec  
+* 🎬 Gravando longplays e editando vídeos no YouTube  
 
 ---
 
 ## 🤝 Soft Skills  
 
-* Aprendo rápido e tenho boa curva de aprendizado  
-* Focado e comprometido em entregar um bom trabalho  
+* Rápida curva de aprendizado  
+* Focado e comprometimento com projetos 
 * Trabalho bem em equipe e gosto de colaborar  
 * Disposto a ajudar sempre que possível  
 * Criativo, com forte influência da **cultura geek e pop**  
@@ -112,23 +112,25 @@
 ## 🎲 Interesses Pessoais  
 
 ### 🎮 Games Favoritos  
-* Fortnite – Desde a Temporada 1 (2017)  
-* Rocket League – Desde 2020  
-* Castle Crashers – Desde 2020  
-* Bioshock – Desde 2016
-* Silent Hill 2 - Desde 2025
+* Fortnite
+* Rocket League
+* Dark Souls
+* Grand Theft Auto VI
+* Bioshock
+* Silent Hill 2
 
 ### 📖 Obras Favoritas  
-* O Hobbit (Livro)  
-* Star Wars (Livro e Filme)  
-* Jojo's Bizarre Adventure (Mangá e Anime)  
-* The Office (Série)  
+* O Hobbit
+* Star Wars
+* Jojo's Bizarre Adventure
+* Dragon Ball
+* The Office
 
 ### 🎸 Artistas e Bandas Favoritas  
-* Ramones – Música favorita: *Pet Sematery*  
-* Descendents – Música favorita: *I’m the One*  
-* Bee Gees – Música favorita: *I Started a Joke*  
-* Nirvana – Música favorita: *Lithium*
+* Ramones – *Pet Sematery*  
+* Descendents – *I’m the One*  
+* Bee Gees –  *I Started a Joke*  
+* Nirvana – *Lithium*
 
 
 ---
@@ -136,6 +138,6 @@
 ## 📊 Estatísticas GitHub  
 
 <a href="https://github.com/ArielThiago">
-<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arielthiago&layout=compact&langs_count=7&theme=dracula"/>
-<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=arielthiago&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img loading="lazy" height="180em" src="https://vercel.app"/>
+  <img loading="lazy" height="180em" src="https://vercel.app"/>
 </a>
