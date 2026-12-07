@@ -137,7 +137,7 @@
 
 ## 📊 Estatísticas GitHub  
 
-<a href="https://github.com/ArielThiago">
-  <img loading="lazy" height="180em" src="https://vercel.app"/>
-  <img loading="lazy" height="180em" src="https://vercel.app"/>
+<a href="https://github.com">
+  <img loading="lazy" height="180em" src="./profile/top-langs.svg" alt="Top Linguagens" />
+  <img loading="lazy" height="180em" src="./profile/stats.svg" alt="Estatísticas GitHub" />
 </a>
